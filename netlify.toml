@@ -1,0 +1,11 @@
+[build]
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+
+[[redirects]]
+  from = "/api/paystack-momo-ghs"
+  to = "/.netlify/functions/paystack-momo-ghs"
+  status = 200
+  force = true
